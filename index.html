@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaojie Wang | App Developer</title>
+    <meta name="description" content="Personal portfolio of Chaojie Wang, an App Developer specializing in iOS and mobile experiences. Creator of MoodGain and Focus.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="container">
+        <div class="logo">&lt;CW /&gt;</div>
+        <div class="nav-links">
+            <a href="#about">关于</a>
+            <a href="#projects">项目</a>
+            <a href="#contact">联系</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="subtitle">你好，我是 Chaojie Wang</div>
+            <h1>独立开发者。<br><span style="color: var(--text-secondary)" id="typing-text"></span><span class="cursor">|</span></h1>
+            <p>我专注于构建注重用户体验的移动应用。将想法转化为优雅、实用的代码。</p>
+            <a href="#projects" class="cta-button">查看我的作品</a>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title"><span>01.</span> 精选作品</h2>
+
+            <!-- Project 1: MoodGain -->
+            <div class="project-card">
+                <div class="project-visual moodgain-bg">
+                    <!-- Placeholder Icon -->
+                    <i class="fa-solid fa-face-smile visual-placeholder" style="color: #a78bfa;"></i>
+                </div>
+                <div class="project-content">
+                    <h3>MoodGain</h3>
+                    <div class="project-description">
+                        <p>一款专注于心理健康的情绪追踪应用。帮助用户记录每日心情波动，通过数据可视化分析情绪趋势，从而更好地了解自我，提升生活幸福感。</p>
+                    </div>
+                    <ul class="tech-stack">
+                        <li>iOS</li>
+                        <li>SwiftUI</li>
+                        <li>CoreData</li>
+                        <li>Charts</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" title="App Store"><i class="fa-brands fa-app-store-ios"></i></a>
+                        <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Focus -->
+            <div class="project-card reversed">
+                <div class="project-visual focus-bg">
+                    <!-- Placeholder Icon -->
+                    <i class="fa-solid fa-clock visual-placeholder" style="color: #2dd4bf;"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Focus <span class="project-status">开发中</span></h3>
+                    <div class="project-description">
+                        <p>一款极简主义的番茄钟与专注力工具。旨在帮助用户在嘈杂的数字环境中找回深度工作的能力。功能包括自定义专注时长、白噪音背景以及详细的专注统计报告。</p>
+                    </div>
+                    <ul class="tech-stack">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>Local Notifications</li>
+                        <li>Supabase</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" title="查看预览"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title" style="justify-content: center; margin-bottom: 1rem;"><span>02.</span> 保持联系</h2>
+            <h2 style="color: var(--text-primary)">有什么想法吗？</h2>
+            <p>无论是关于新项目的合作机会，还是仅仅想聊聊技术，我的收件箱随时为您敞开。我会尽力回复每一封邮件。</p>
+            <a href="mailto:hello@example.com" class="cta-button">打个招呼</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed & Built by Chaojie Wang &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
